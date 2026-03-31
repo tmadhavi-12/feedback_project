@@ -1,0 +1,21 @@
+<h2>📊 Feedback Dashboard</h2>
+
+<table border="1" cellpadding="10">
+    <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Subject</th>
+        <th>Rating</th>
+        <th>Comment</th>
+    </tr>
+
+    {% for f in feedbacks %}
+    <tr>
+        <td>{{ f.name }}</td>
+        <td>{{ f.email }}</td>
+        <td>{{ f.subject.name }}</td>
+        <td>{{ f.rating }}</td>
+        <td>{{ f.comment }}</td>
+    </tr>
+    {% endfor %}
+</table>
